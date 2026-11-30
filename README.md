@@ -109,3 +109,10 @@ Display: I2C LCD
 ---
 
 This project is developed as an academic IoT project.
+## Project Hardware Images
+
+### Hardware Setup – Image 1
+![RFID Attendance System](images/WhatsApp%20Image%202026-11-30%20at%2015.50.20.jpeg)
+
+### Hardware Setup – Image 2
+![RFID Attendance System](images/WhatsApp%20Image%202026-11-30%20at%2015.50.20%20(1).jpeg)
